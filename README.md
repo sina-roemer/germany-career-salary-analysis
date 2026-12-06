@@ -8,11 +8,12 @@ An English-language Streamlit portfolio project for exploring how experience, sk
 
 ## Portfolio work sample
 
-- [One-page PDF overview](outputs/work_sample.pdf)
+- [Three-page PDF portfolio](outputs/work_sample.pdf)
 - [Paste-ready application description](outputs/application_description.txt)
 - [Reproducible sample metrics](outputs/analysis_metrics.json)
+- [Platform, code, and SQL screenshots](outputs/portfolio_assets/)
 
-The PDF's headline comparison is calculated from the same seed-42 sample and analytics functions used by the app: median modeled gross salary is EUR 27,700 at 0 years of experience and EUR 112,300 at 15 years (+305%). This relationship is deliberately encoded in the synthetic salary formula. It is not an observed return to experience or a real-world estimate.
+The PDF includes actual platform screenshots, the chart implementation, and an executed SQLite query. Its headline comparison is calculated from the same seed-42 sample and analytics functions used by the app: median modeled gross salary is EUR 27,700 at 0 years of experience and EUR 112,300 at 15 years (+305%). This relationship is deliberately encoded in the synthetic salary formula. It is not an observed return to experience or a real-world estimate.
 
 ## Explore the platform
 
@@ -76,10 +77,12 @@ CareerPathAnalytics/
 │   ├── data.py
 │   └── forecast.py
 ├── scripts/
+│   ├── build_portfolio_pdf.py
 │   └── build_work_sample.py
 ├── outputs/
 │   ├── analysis_metrics.json
 │   ├── application_description.txt
+│   ├── portfolio_assets/
 │   └── work_sample.pdf
 ├── tests/
 ├── requirements.txt
@@ -98,13 +101,13 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-To regenerate the PDF, application text, and exact seed-42 metrics:
+To regenerate the three-page PDF and its SQL/code visuals, first run the Streamlit app and save a dashboard screenshot and salary-by-experience chart in `outputs/portfolio_assets/`. Then run:
 
 ```powershell
-python scripts/build_work_sample.py
+python scripts/build_portfolio_pdf.py
 ```
 
-The PDF builder uses the existing runtime dependencies and Python standard library. Run tests with `pip install -r requirements-dev.txt` followed by `pytest`.
+The portfolio PDF builder uses Pillow and Microsoft Edge (headless print-to-PDF). To regenerate the optional one-page brief as `outputs/work_sample_brief.pdf`, plus the application text and exact seed-42 metrics, run `python scripts/build_work_sample.py`. Run tests with `pip install -r requirements-dev.txt` followed by `pytest`.
 
 ## Optional OpenAI advisor
 

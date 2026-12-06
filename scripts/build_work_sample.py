@@ -1,4 +1,4 @@
-"""Build the one-page portfolio PDF and its data-derived application summary."""
+"""Build an optional one-page brief and data-derived application summary."""
 
 from __future__ import annotations
 
@@ -301,7 +301,7 @@ def build() -> None:
     pdf = _pdf_document(commands)
     if pdf.count(b"/Type /Page ") != 1:
         raise RuntimeError("The work sample PDF must contain exactly one page.")
-    (OUTPUTS / "work_sample.pdf").write_bytes(pdf)
+    (OUTPUTS / "work_sample_brief.pdf").write_bytes(pdf)
 
     manifest = {
         "seed": 42,
