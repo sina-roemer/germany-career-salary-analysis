@@ -1,0 +1,32 @@
+{
+  "seed": 42,
+  "professionals": 100000,
+  "salary_at_zero_median_eur": 27700,
+  "salary_at_fifteen_median_eur": 112300,
+  "experience_median_change_percent": 305.42,
+  "average_salary_eur": 63466.86,
+  "median_salary_eur": 55400.0,
+  "top_industry_average_salaries_eur": [
+    {
+      "industry": "Technology & Software",
+      "average_salary": 71508.09
+    },
+    {
+      "industry": "Banking & Finance",
+      "average_salary": 69875.61
+    },
+    {
+      "industry": "Chemicals & Pharmaceuticals",
+      "average_salary": 68428.98
+    },
+    {
+      "industry": "Management Consulting",
+      "average_salary": 68333.95
+    },
+    {
+      "industry": "Mechanical Engineering",
+      "average_salary": 67787.95
+    }
+  ],
+  "application_description_words": 79
+}
