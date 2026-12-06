@@ -2,6 +2,8 @@
 
 An English-language Streamlit portfolio project for exploring how experience, skills, industry, and location relate to career development and salary in Germany.
 
+**Public repository:** [https://github.com/sina-roemer/germany-career-salary-analysis](https://github.com/sina-roemer/germany-career-salary-analysis)
+
 > **Data transparency:** This project does not use real salaries, job postings, employee records, or any external labor-market dataset. Its 100,000 professional profiles are synthetic and generated deterministically by [`career_analytics/data.py`](career_analytics/data.py). Salary and career patterns are illustrative properties of the generator, not findings about Germany's labor market.
 
 ## Portfolio work sample
